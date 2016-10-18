@@ -15,4 +15,8 @@
 8: Spider pet
 
 9: Beer Pong / drinking game
+
+10: Paintball rules
+
+11: Boxing trainner
  
