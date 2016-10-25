@@ -7,7 +7,9 @@ Something that tells you where do you need to put the pressure while you skate d
 ### Arduino Material
 
 Arduino
+
 3 Pressure detector
+
 6 mini-leds (3 green, and 3 red)
 
 Bluetooth
