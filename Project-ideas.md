@@ -35,4 +35,10 @@ A game to have fun with friend before and during a party. The object encourages 
 It consists in a new clothing that detects when you have been shoot and enables your weapon. The first time you have been shoot, the weapon stays enabled for 20 seconds. The second time, the paintball marker stays enabled for 40 seconds and the thirt time for 1 minute. If you are shoot again, your rifle stays desactivated since the paintball manager activates it again.
 
 11: Boxing trainner
+
+A punching bag that every time you punch it, it answers with a paintful sound. It has also different training series that gides you for an entertining and dynamic sporty session. Finally it also encourages you by telling different "insulting" sentences.  
+
+12: Ice skating tutorial
+
+Something that tells you where do you need to put the pressure while you skate doing different kind of figures and jumps. It can also record what you have done, and tells you if you are doing it right or wrong.
  
