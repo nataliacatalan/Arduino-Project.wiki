@@ -6,25 +6,25 @@ Something that tells you where do you need to put the pressure while you skate d
 
 ### Arduino Material
 
-Arduino
+* Arduino
 
-3 Pressure detector
+* 3 Pressure detector
 
-6 mini-leds (3 green, and 3 red)
+* 6 mini-leds (3 green, and 3 red)
 
-Bluetooth
+* Bluetooth
 
-Cables
+* Cables
 
-Battery
+* Battery
 
 ### Model Materials
 
-Plastic bracelet
+* Plastic bracelet
 
-Ice skate
+* Ice skate
 
-Shoe insole
+* Shoe insole
 
 
 
