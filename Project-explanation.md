@@ -1,4 +1,3 @@
-Presentation of the Arduino's Project. We are Nasim Nounou, Xavier Agulló and Natàlia Catalan
 
 ## Ice skating tutorial
 
