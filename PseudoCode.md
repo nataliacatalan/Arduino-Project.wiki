@@ -1,4 +1,6 @@
-'''int sensor1;
+'''
+
+int sensor1;
 int sensor2;
 int sensor3;
 int ledred1;
@@ -48,4 +50,6 @@ void loop() {
 
   }
 
-}'''
+}
+
+'''
