@@ -9,7 +9,6 @@ int ledgreen2;
 int ledgreen3
 int swich;
 
-
 void setup()
 
 pinMode (sensor1, INPUT_PULLUP);
@@ -23,8 +22,6 @@ pinMode (ledgreen2, OUTPUT);
 pinMode (ledgreen3, OUTPUT);
 pinMode (swich, INPUT_PULLUP);
 
-  
-
 }
 
 void loop() {
@@ -36,11 +33,9 @@ void loop() {
 
   if (reading == 1023){
 
-
   }
 
   else if (reading == 512){
-
 
   }
 
