@@ -1,6 +1,4 @@
-codig per penjar a la wiki el pseudocode
-
-Here we have written the tomabrush pseudocode:
+Here we have written the pseudocode:
 ```
 
 int led1R
