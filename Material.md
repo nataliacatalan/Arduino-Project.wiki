@@ -4,7 +4,7 @@
 
 * 3 Pressure detector
 
-* 6 mini-leds (3 green, and 3 red)
+* 3 RGB leds 
 
 * Bluetooth
 
