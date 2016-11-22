@@ -1,5 +1,5 @@
 Here we have written the pseudocode:
-```
+```C
 
 int led1R
 int led1G
