@@ -76,7 +76,7 @@ void loop() {
 
 ```
 
-Then, we have been evolving it until complete the first part.
+Then, we have been evolving it until complete the first part. The working ratio of the presssure sensors is missing.
 ```C
 
 int led1R
