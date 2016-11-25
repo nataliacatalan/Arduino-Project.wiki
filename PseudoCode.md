@@ -268,4 +268,65 @@ void loop() {
     }
 
 ```
+Then we elaborate the secont part of the code:
 
+```C
+
+//************************************************************************
+  //BUCLE
+
+  if (swichmode == 3) {
+
+    valorS1 = analogRead(sensor1);
+    valorS2 = analogRead(sensor2);
+    valorS3 = analogRead(sensor3);
+
+    if (valorS1 > XXX) { ////piques de punta
+
+      if (startjump = 0) {
+        startjump = 1;
+      }
+    }
+
+
+    if (valorS3 < YYY) {
+
+      startmillis2 = millis();
+    }
+
+    if (valoprS3 > YYY) {
+
+      lastmillis2 = millis() - startmillis2;
+    }
+
+    if (startjump == 1) {
+
+      if (valorS2 > valorS1 && valorS2 > valorS3) {
+        green2();
+      }
+
+      else if (valorS2 < valorS1 && valorS1 > valorS3) {
+        blue2();
+        red1();
+      }
+
+      else if (valorS2 < valorS3 && valorS3 > valorS1) {
+        blue2();
+        red3();
+      }
+
+    }
+
+    if (startjump == 0) {
+      off();
+
+    }
+
+    if (lastmillis2 >= 2000) {
+      startjump = 0;
+
+    }
+  }       //swich
+}     //loop
+
+```
