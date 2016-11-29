@@ -1,3 +1,5 @@
+Code by **greekart**: [Link](https://forum.arduino.cc/index.php?topic=413628.0)
+
 ```C
 
 #include <SoftwareSerial.h>
