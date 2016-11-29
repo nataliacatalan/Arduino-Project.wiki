@@ -2,6 +2,29 @@
 
 * Arduino Nano
 
+* 3 Pressure detector
+
+* 3 RGB leds
+
+* Bluetooth
+
+* Cables
+
+* Battery
+
+### Model Materials
+
+* Plastic bracelet
+
+* Ice skate
+
+* Shoe insole
+
+
+
+
+* Arduino Nano
+
 We have bought two Arduinos Nano to elaborate our project and we have checked it's correct use using the following simple code onn a blinking led. The result was positive, and the Arduino worked well.
 
 ```C
@@ -23,8 +46,6 @@ delay(500);
 }
 
 ```
-
-* 3 Pressure detector
 
 * 3 RGB leds
 
@@ -137,19 +158,7 @@ void loop() {
 
 ```
 
-* Bluetooth
 
-* Cables
-
-* Battery
-
-### Model Materials
-
-* Plastic bracelet
-
-* Ice skate
-
-* Shoe insole
 
 
 
