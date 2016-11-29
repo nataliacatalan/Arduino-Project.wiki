@@ -20,10 +20,6 @@
 
 * Shoe insole
 
-
-
-
-
 #### Arduino Nano
 
 We have bought two Arduinos Nano to elaborate our project and we have checked it's correct use using the following simple code onn a blinking led. The result was positive, and the Arduino worked well.
@@ -48,7 +44,7 @@ delay(500);
 
 ```
 
-* 3 RGB leds
+#### 3 RGB leds
 
 In order to know how the RGB LEDs work, we create simple code to learn how to use them. The following codes are, firstly a simple blinking led in three colors, and secondly the same blinking but activated with a button. 
 
