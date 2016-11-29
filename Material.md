@@ -23,7 +23,7 @@
 
 
 
-* Arduino Nano
+### Arduino Nano
 
 We have bought two Arduinos Nano to elaborate our project and we have checked it's correct use using the following simple code onn a blinking led. The result was positive, and the Arduino worked well.
 
