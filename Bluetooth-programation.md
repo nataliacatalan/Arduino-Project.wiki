@@ -1,4 +1,4 @@
-Code by **greekart**:  [Link to blog](https://forum.arduino.cc/index.php?topic=413628.0)
+Code by **greekart** at [Forum Arduino](https://forum.arduino.cc/index.php?topic=413628.0)
 
 ```C
 
