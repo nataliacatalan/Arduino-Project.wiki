@@ -28,7 +28,7 @@ delay(500);
 
 * 3 RGB leds
 
-In order to know how the RGB LEDs work, we create simple code to learn how to use them. The following codes are, firstly the simple blinking led in three colors, and secondly the sambe blinking but activated with a button. 
+In order to know how the RGB LEDs work, we create simple code to learn how to use them. The following codes are, firstly a simple blinking led in three colors, and secondly the sambe blinking but activated with a button. 
 
 
 ```C
