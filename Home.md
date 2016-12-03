@@ -11,5 +11,5 @@ Welcome to the Arduino-Project wiki! We are Nasim Nounou, Xavier Agulló and Nat
 #### Checking Material
 
 * [Led's programation](https://github.com/nataliacatalan/Arduino-Project/wiki/Project-Ideas)
-* [Bluetooth] (https://github.com/nataliacatalan/Arduino-Project/wiki/Project-explanation)
+* [Bluetooth programation] (https://github.com/nataliacatalan/Arduino-Project/wiki/Project-explanation)
 * [Arduino Nano] (https://github.com/nataliacatalan/Arduino-Project/wiki/Material)
