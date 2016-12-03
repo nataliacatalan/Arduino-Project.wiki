@@ -1,14 +1,10 @@
+To connect the Bluetooth, we started by watching different [blogs] (http://www.martyncurrey.com/arduino-with-hc-05-bluetooth-module-at-mode/) about
+
 Types of connection we have checked:
  
 ![alt text](https://github.com/nataliacatalan/Arduino-Project/blob/309bd86bb4ceb1f81e3f5e1a4f1726f7e4054310/BLUETOOTH/FSKAI30HMMFE6UO.MEDIUM.jpg)
 
 ![alt text](https://github.com/nataliacatalan/Arduino-Project/blob/309bd86bb4ceb1f81e3f5e1a4f1726f7e4054310/BLUETOOTH/HC-05-AT-Mode-Connections-to-Arduino-584x460.jpg)
-
-
-
-
-
-
 
 
 Code by **greekart** at [Forum Arduino](https://forum.arduino.cc/index.php?topic=413628.0)
