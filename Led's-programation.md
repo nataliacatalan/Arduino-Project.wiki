@@ -4,7 +4,7 @@ Our product should bring three RGB LEDs to indicate various things in one object
 
 At first, we thought it Led RGB worked like a normal LED, except that had several inputs for different colours. But when we did the first tests, we realized that RGB LED's operate in a different way. First, the output of the LED must go to the 5V instead of Ground, which is what a normal LED works. Then, we observed that in such as Digital as Analog, the activation of Led’s was reversing than normal. That is, for lighting the LED (Digital) has scheduled LOW instead of HIGH, and turn it off, you should also program in reverse; and lighting the LED (Analog) program has 0 instead of 255, and turn it off, you should also program in reverse. Finally, we note that entries for different LED colours are different between RGB LED's. Therefore, we had to discover what order colours have our input Led's.
 
-We create simple code to learn how to use them. The following codes are, firstly a simple blinking led in three colors, and secondly the same blinking but activated with a button. 
+We create simple code to learn how to use them. The following codes are, firstly a simple blinking led in three colors, and secondly the same blinking but activated with a button, and finally three blinking LEDs activated with three buttons, just like our project will do, but instread of buttons, pressure sensors.
 
 
 ```C
@@ -109,6 +109,165 @@ void loop() {
   }
 
 }
+
+
+```
+
+```C
+
+int led1R = 13;
+int led1G = 11;
+int led1B = 12;
+int led2R = 6;
+int led2G = 4;
+int led2B = 5;
+int led3R = 3;
+int led3G = 10;
+int led3B = 2;
+int sensor1 = 8;
+int sensor2 = 7;
+int sensor3 = 9;
+
+///****************************************************
+/// FUNCTIONS
+
+void red1() {
+  digitalWrite(led1R, LOW);
+  digitalWrite(led1G, HIGH);
+  digitalWrite(led1B, HIGH);
+
+}
+void green1() {
+  digitalWrite(led1R, HIGH);
+  digitalWrite(led1G, LOW);
+  digitalWrite(led1B, HIGH);
+
+}
+void blue1() {
+  digitalWrite(led1R, HIGH);
+  digitalWrite(led1G, HIGH);
+  digitalWrite(led1B, LOW);
+
+}
+void red2() {
+  digitalWrite(led2R, LOW);
+  digitalWrite(led2G, HIGH);
+  digitalWrite(led2B, HIGH);
+
+}
+void green2() {
+  digitalWrite(led2R, HIGH);
+  digitalWrite(led2G, LOW);
+  digitalWrite(led2B, HIGH);
+
+}
+void blue2() {
+  digitalWrite(led2R, HIGH);
+  digitalWrite(led2G, HIGH);
+  digitalWrite(led2B, LOW);
+
+}
+
+void red3() {
+  digitalWrite(led3R, LOW);
+  digitalWrite(led3G, HIGH);
+  digitalWrite(led3B, HIGH);
+
+}
+void green3() {
+  digitalWrite(led3R, HIGH);
+  digitalWrite(led3G, LOW);
+  digitalWrite(led3B, HIGH);
+
+}
+void blue3() {
+  digitalWrite(led3R, HIGH);
+  digitalWrite(led3G, HIGH);
+  digitalWrite(led3B, LOW);
+
+}
+
+void off() {
+  digitalWrite(led1R, HIGH);
+  digitalWrite(led1G, HIGH);
+  digitalWrite(led1B, HIGH);
+  digitalWrite(led2R, HIGH);
+  digitalWrite(led2G, HIGH);
+  digitalWrite(led2B, HIGH);
+  digitalWrite(led3R, HIGH);
+  digitalWrite(led3G, HIGH);
+  digitalWrite(led3B, HIGH);
+
+}
+
+///****************************************************
+///SETUP
+
+void setup() {
+  pinMode(led1R, OUTPUT);
+  pinMode(led1G, OUTPUT);
+  pinMode(led1B, OUTPUT);
+  pinMode(led2R, OUTPUT);
+  pinMode(led2G, OUTPUT);
+  pinMode(led2B, OUTPUT);
+  pinMode(led3R, OUTPUT);
+  pinMode(led3G, OUTPUT);
+  pinMode(led3B, OUTPUT);
+  pinMode(sensor1, INPUT);
+  pinMode(sensor2, INPUT);
+  pinMode(sensor3, INPUT);
+
+
+
+}
+
+///****************************************************
+///LOOP
+
+void loop() {
+
+  int button1 = digitalRead(sensor1);
+  int button2 = digitalRead(sensor2);
+  int button3 = digitalRead(sensor3);
+
+  if (button1 == 1) {
+    red1();
+    delay(1000);
+    green1();
+    delay(1000);
+    blue1();
+    delay(1000);
+
+
+  }
+
+  if (button2 == 1) {
+    red2();
+    delay(1000);
+    green2();
+    delay(1000);
+    blue2();
+    delay(1000);
+
+  }
+
+  if (button3 == 1) {
+    red3();
+    delay(1000);
+    green3();
+    delay(1000);
+    blue3();
+    delay(1000);
+
+  } else {
+    off();
+
+
+
+  }
+
+}
+
 
 
 ```
