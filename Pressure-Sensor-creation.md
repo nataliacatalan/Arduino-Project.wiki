@@ -1,3 +1,13 @@
+To elaborate our project, we needed three pressure sensors. We decided to create our own senors using a conductive bag. The elaboration consists in cutting some layers of materia (as we want a sensor that works with hight weights, we put 5 layers of material) and on the top and bottom we placed the two wires making a curl. To maintain everything together, we put some Scotch tape on the surfaces.
+
+Here you can see a picture of our pressure sensors.
+
+
+
+The connection with the Arduino board is the following:
+
+To calculate the type of resistance we have to put, we calculated the intensity between the different parts of the sensor using a voltmeter and the result was taht the most appropiate is the 50 Ω one.
+
 ```C
 int sensor = A2;
 int value;
