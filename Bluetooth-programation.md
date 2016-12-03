@@ -1,4 +1,7 @@
 
+Inline-style: 
+![alt text](https://github.com/nataliacatalan/Arduino-Project/blob/309bd86bb4ceb1f81e3f5e1a4f1726f7e4054310/BLUETOOTH/FSKAI30HMMFE6UO.MEDIUM.jpg)
+
 
 
 
