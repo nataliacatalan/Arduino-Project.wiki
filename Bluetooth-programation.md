@@ -81,3 +81,5 @@ void loop() {
 }
 
 ```
+
+So, as there's no possible communication between us and the Bluetooth sensor, we can't program it to connect with the slave sensor. 
