@@ -21,3 +21,6 @@ delay(500);
 }
 
 ```
+
+
+![](https://github.com/nataliacatalan/Arduino-Project/blob/master/Fitxer_006(1).jpeg)
