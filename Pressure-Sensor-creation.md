@@ -7,6 +7,7 @@ Here you can see a picture of our pressure sensors.
 The connection with the Arduino board is the following:
 
 ![](https://github.com/nataliacatalan/Arduino-Project/blob/master/Fitxer_005(1).jpeg)
+![](https://github.com/nataliacatalan/Arduino-Project/blob/master/pressure.jpg)
 
 To calculate the type of resistance we have to put, we calculated the intensity between the different parts of the sensor using a voltmeter and the result was taht the most appropiate is the 50 Ω one.
 
