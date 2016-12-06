@@ -11,6 +11,8 @@ The connection with the Arduino board is the following:
 
 To calculate the type of resistance we have to put, we calculated the intensity between the different parts of the sensor using a voltmeter and the result was taht the most appropiate is the 50 Ω one.
 
+When we started testing the values with the sensors in the foot, the results were, when the foot wasn't touching the floor, between 200-300 and, when it was touching the floor, from 300 to 450 approx. 
+
 ```C
 int sensor = A2;
 int value;
