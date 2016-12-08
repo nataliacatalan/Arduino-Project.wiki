@@ -19,9 +19,10 @@ Here you can fing how we destributed all the information:
 * [Flow Diagram] (https://github.com/nataliacatalan/Arduino-Project/wiki/Flow-Diagram)
 * [Pseudo Code] (https://github.com/nataliacatalan/Arduino-Project/wiki/PseudoCode)
 
-#### Checking Material
+#### Checking Material and new code
 
 * [Led's programation](https://github.com/nataliacatalan/Arduino-Project/wiki/Led's-programation)
 * [Bluetooth programation] (https://github.com/nataliacatalan/Arduino-Project/wiki/Bluetooth-programation)
 * [Arduino Nano] (https://github.com/nataliacatalan/Arduino-Project/wiki/Arduino-Nano)
 * [Pressure Sensor creation] (https://github.com/nataliacatalan/Arduino-Project/wiki/Pressure-Sensor-creation)
+* [Smoothing] (https://github.com/nataliacatalan/Arduino-Project/wiki/Smoothing)
