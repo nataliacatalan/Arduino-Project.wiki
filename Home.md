@@ -1,4 +1,6 @@
-Welcome to the Arduino-Project wiki! We are Nasim Nounou, Xavier Agulló and Natàlia Catalan!
+Welcome to the Arduino-Project wiki! We are Nasim Nounou, Xavier Agulló and Natàlia Catalan! 
+
+The aim of this project is to elaborate a Arduino based product that could interact thanks to different sensors. The main ideas are, or create a new product, or choose an existing one, and modify it using our Arduino knowledge  to create an improved product.
 
 ### Index
 
