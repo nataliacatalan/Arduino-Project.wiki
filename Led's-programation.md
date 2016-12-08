@@ -1,6 +1,6 @@
 #### 3 RGB leds
 
-Our product should bring three RGB LEDs to indicate various things in one object. So we have to see how it worked an RGB LED to incorporate it into the product and the Arduino. Firsly we've seen that there's many ways of connecting LED'S depending on the type you have. All of them have 4 legs, but the function of the each leg changes. Some of them are R-GROUND-G-B, other are R-G-GROUND-B or R-GROUND-B-G. After taste all the options, our LED'S need to be connected the following way:
+Our product should bring three RGB LEDs to indicate various things in one object. So we have to see how it worked an RGB LED to incorporate it into the product and the Arduino. Firsly we've seen that there's many ways of connecting LED'S depending on the type you have. All of them have 4 legs, but the function of the each leg changes. Some of them are R-GROUND-G-B, other are R-G-GROUND-B or R-5V-B-G. After taste all the options, our LED'S need to be connected the following way:
 
 ![](https://github.com/nataliacatalan/Arduino-Project/blob/master/ledconnexiion.jpg)
 
