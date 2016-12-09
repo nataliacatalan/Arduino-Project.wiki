@@ -10,7 +10,7 @@ int led2B = 5;
 int led3R = 3;
 int led3G = 10;
 int led3B = 2;
-int sensor1 = A1; //he cambiado los botones de digital a analog
+int sensor1 = A1; 
 int sensor2 = A2;
 int sensor3 = A3;
 int startangel;
@@ -125,7 +125,7 @@ void loop() {
   int valorS1 = analogRead(sensor1);
   int valorS2 = analogRead(sensor2);
   int valorS3 = analogRead(sensor3);
-  int pres1 = map (valorS1, -200, 450, 0, 500); //Al volverlo analog hemos substituido el valorS1 por pres1
+  int pres1 = map (valorS1, -200, 450, 0, 500); 
   int pres2 = map (valorS2, -200, 450, 0, 500);
   int pres3 = map (valorS3, -200, 450, 0, 500);
   
@@ -157,9 +157,7 @@ off();
     red3();
     delay(1000);
 
- // } else  {
-   // off();
-    
+     
   }
   Serial.print(pres1);
     Serial.print("____");Serial.print (pres2); Serial.print("____"); 
