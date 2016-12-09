@@ -28,4 +28,4 @@ Here you can fing how we destributed all the information:
 * [Smoothing] (https://github.com/nataliacatalan/Arduino-Project/wiki/Smoothing)
 
 #### Final codes
-*[Final codes] (https://github.com/nataliacatalan/Arduino-Project/wiki/Final-Codes)
+* [Final codes] (https://github.com/nataliacatalan/Arduino-Project/wiki/Final-Codes)
