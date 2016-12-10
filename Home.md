@@ -4,7 +4,7 @@ The aim of this project is to elaborate a Arduino based product that could inter
 
 We want to present you Skatech, a new way of improving your ice skating skills. The device is a template for your boot, that corrects your position while you are trainning and practicing some of the basic jumps loops and angels. Thanks to a bracelet you are wearing when you are training, you can see where are you putting all the pressure, and when this should be. It's an excellent way to practice, and know which are your main faults. If you didin't know why that jump didn't went out, now woul will know!
 
-Here you can fing how we destributed all the information:
+Here you can find how we destributed all the information:
 
 ### Index
 
