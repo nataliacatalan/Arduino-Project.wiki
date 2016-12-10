@@ -1,9 +1,5 @@
 To elaborate our project, we needed three pressure sensors. We decided to create our own senors using a conductive bag. The elaboration consists in cutting some layers of materia (as we want a sensor that works with hight weights, we put 5 layers of material) and on the top and bottom we placed the two wires making a curl. To maintain everything together, we put some Scotch tape on the surfaces.
 
-Here you can see a picture of our pressure sensors.
-
-
-
 The connection with the Arduino board is the following:
 
 ![](https://github.com/nataliacatalan/Arduino-Project/blob/master/Fitxer_005(1).jpeg)
