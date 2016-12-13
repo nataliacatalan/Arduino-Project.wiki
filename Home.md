@@ -8,19 +8,18 @@ Here you can find how we destributed all the information:
 
 ### Index
 
-#### Ideation Process
+#### Inspiration Process
 
 * [Project Ideas](https://github.com/nataliacatalan/Arduino-Project/wiki/Project-Ideas)
 * [Project explanation] (https://github.com/nataliacatalan/Arduino-Project/wiki/Project-explanation)
 * [Material] (https://github.com/nataliacatalan/Arduino-Project/wiki/Material)
 
-#### Implementation Process
+#### Ideation Process
 
 * [Flow Diagram] (https://github.com/nataliacatalan/Arduino-Project/wiki/Flow-Diagram)
 * [Pseudo Code] (https://github.com/nataliacatalan/Arduino-Project/wiki/PseudoCode)
 
-#### Checking Material and new code
-
+#### Implementation Process
 * [Led's programation](https://github.com/nataliacatalan/Arduino-Project/wiki/Led's-programation)
 * [Bluetooth programation] (https://github.com/nataliacatalan/Arduino-Project/wiki/Bluetooth-programation)
 * [Arduino Nano] (https://github.com/nataliacatalan/Arduino-Project/wiki/Arduino-Nano)
