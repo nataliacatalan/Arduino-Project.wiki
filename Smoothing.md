@@ -1,4 +1,4 @@
-We have investigating how to use a smoothing code in order to avoid the noise or erratic reads of the sensor. The link is hrom the Arduino page, and you can find it [here] (https://www.arduino.cc/en/Tutorial/Smoothing). Finally we dind't use it, because the reads of the sensor were precise enough.
+We have investigating how to use a smoothing code in order to avoid the noise or erratic reads of the sensor. The link is hrom the Arduino page, and you can find it [here] (https://www.arduino.cc/en/Tutorial/Smoothing). Finally we dind't use it, because the reads of the sensor were uniform enough, and we dodn't want to loose precission as it's very important for our project.
 
 ```C
 /*
