@@ -8,7 +8,7 @@ Types of connection we have checked:
 
 Once we had the Bluetooth connected, we learned that by pressing the button on the board the mode can change form slave to master and vice versa. Some videos where really helpul, like [this] (https://www.youtube.com/watch?v=Vr4cdpsoVEo) or [this] (https://www.youtube.com/watch?v=xwu33aA89qQ).
 
-The problem we had is that once the bluetooth was turned on, it didn't recieve any AT command even if the channel was the correct one according to the maker (9600). As existed the possibility of an error on the fabrication, we investigated a possible code to find which was the correct "communication channel". We found the following code by **greekart** at [Forum Arduino](https://forum.arduino.cc/index.php?topic=413628.0) taht checks the correct channel, but the result was that no channel was able to connect. The following code is the one we've use to check it.
+The problem we had is that once the bluetooth was turned on, it didn't recieve any AT command even if the channel was the correct one according to the maker (9600). As existed the possibility of an error on the fabrication, we investigated a possible code to find which was the correct "communication channel". We found the following code by **greekart** at [Forum Arduino](https://forum.arduino.cc/index.php?topic=413628.0) that checks the correct channel, but the result was that no channel was able to connect. The following code is the one we've use to check it.
 
 ```C
 
