@@ -28,4 +28,5 @@ Here you can find how we destributed all the information:
 
 #### Final codes
 * [Final codes] (https://github.com/nataliacatalan/Arduino-Project/wiki/Final-Codes)
+* [Final Product] (https://github.com/nataliacatalan/Arduino-Project/wiki/Final-Product)
 * [Conclusion] (https://github.com/nataliacatalan/Arduino-Project/wiki/Conclusion)
